@@ -152,7 +152,6 @@ Thiết kế theo mô hình distributed column store, đảm bảo hiệu suất
 - Giao diện tự động cập nhật định kỳ (polling từ Flask API) để hiển thị dữ liệu mới.
 
 
-
 ## 4. Tổng kết
 
 Hệ thống giám sát sepsis thời gian thực cho bệnh nhân ICU là một giải pháp kết hợp công nghệ Big Data, xử lý luồng (stream processing) và Machine Learning để hỗ trợ y tế chủ động.
